@@ -1,0 +1,6 @@
+chromadb
+faster-whisper
+numpy
+requests
+sounddevice
+vosk
